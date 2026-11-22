@@ -1,0 +1,37 @@
+---
+interface Props {
+  name: string;
+  category: string;
+  description: string;
+  technologies: string[];
+  url: string;
+}
+
+const {
+  name,
+  category,
+  description,
+  technologies,
+  url
+} = Astro.props;
+---
+
+<article class="project-card">
+  <span class="eyebrow">{category}</span>
+
+  <h3>{name}</h3>
+
+  <p>{description}</p>
+
+  <div class="tags">
+    {technologies.map(tech => (
+      <span class="tag">{tech}</span>
+    ))}
+  </div>
+
+  <a href={url}
+     target="_blank"
+     rel="noopener noreferrer">
+    Projekt öffnen ↗
+  </a>
+</article>

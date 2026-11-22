@@ -1,0 +1,45 @@
+---
+import "../styles/global.css";
+---
+
+<!doctype html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1" />
+
+    <meta name="description"
+          content="Softwareprojekte und selbst gehostete
+          Linux-Infrastruktur von Amjad Alsayed Ali." />
+
+    <meta name="theme-color" content="#0b1120" />
+
+    <title>Amjad Alsayed Ali | Engineering Lab</title>
+</head>
+
+<body>
+<div class="container">
+
+    <header>
+        <a class="logo" href="/">AMJAD / LAB</a>
+
+        <nav>
+            <a href="/#projekte">Projekte</a>
+            <a href="/#infrastruktur">Infrastruktur</a>
+            <a href="/#kontakt">Kontakt</a>
+        </nav>
+    </header>
+
+    <main>
+        <slot />
+    </main>
+
+    <footer>
+        © {new Date().getFullYear()} Amjad Alsayed Ali
+        · Self-hosted on Linux
+    </footer>
+
+</div>
+</body>
+</html>

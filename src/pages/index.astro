@@ -1,16 +1,71 @@
 ---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import ProjectCard from "../components/ProjectCard.astro";
+import Contact from "../components/Contact.astro";
+import { projects } from "../data/projects";
+
+const infrastructure = [
+	"Arch Linux",
+	"Nginx",
+	"Systemd",
+	"SSH",
+	"DNS",
+	"TCP/IP",
+	"Let's Encrypt",
+	"Git"
+];
 ---
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+<BaseLayout>
+
+	<section class="hero">
+    <span class="eyebrow">
+      SOFTWARE · INFRASTRUCTURE · SELF-HOSTING
+    </span>
+
+		<h1>Amjad Alsayed Ali.</h1>
+
+		<h2 class="subtitle">
+			Building software. Operating infrastructure.
+		</h2>
+
+		<p>
+			Mein persönliches Engineering Lab für
+			Softwareentwicklung, Linux-Systemadministration
+			und selbst gehostete Anwendungen.
+		</p>
+	</section>
+
+	<section id="projekte">
+		<h2>Meine Projekte</h2>
+
+		<div class="projects">
+			{projects.map(project => (
+				<ProjectCard {...project} />
+			))}
+		</div>
+	</section>
+
+	<section id="infrastruktur">
+		<h2>Infrastruktur</h2>
+
+		<div class="contact-card">
+			<h3>Self-Hosted Linux Homelab</h3>
+
+			<p>
+				Eigenbetriebene Linux-Serverinfrastruktur
+				mit Reverse Proxy, HTTPS, abgesichertem
+				SSH-Fernzugriff und mehreren Webanwendungen.
+			</p>
+
+			<div class="tags">
+				{infrastructure.map(tech => (
+					<span class="tag">{tech}</span>
+				))}
+			</div>
+		</div>
+	</section>
+
+	<Contact />
+
+</BaseLayout>
