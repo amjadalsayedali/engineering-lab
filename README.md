@@ -101,6 +101,12 @@ Server-specific configurations and sensitive infrastructure details are not part
 - Improve deployment and automation skills
 - Document and showcase personal engineering projects
 
+## Documentation
+
+- [Infrastructure Architecture](docs/infrastructure.md)
+- [CI/CD and Deployment](docs/deployment.md)
+- [GitHub Actions Workflow](.github/workflows/deploy.yml)
+
 ## Author
 
 **Amjad Alsayed Ali**
