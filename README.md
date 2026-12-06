@@ -1,43 +1,112 @@
-# Astro Starter Kit: Minimal
+# Engineering Lab
 
-```sh
-npm create astro@latest -- --template minimal
-```
+My personal engineering website and central entry point to my technical projects and self-hosted applications.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+**Live Website:** [www.amjadalsayedali.de](https://www.amjadalsayedali.de)
 
-## 🚀 Project Structure
+## Overview
 
-Inside of your Astro project, you'll see the following folders and files:
+Engineering Lab is a personal project focused on web development, self-hosting and IT infrastructure.
+
+The website serves as a central platform for presenting my projects and providing access to applications running on my personal Linux server.
+
+This repository contains the source code of the website.
+
+## Technology Stack
+
+### Website
+
+- Astro
+- TypeScript
+- HTML
+- CSS
+
+### Hosting Infrastructure
+
+- Linux
+- Docker
+- Nginx
+- Reverse Proxy
+- HTTPS
+- Custom Domains and Subdomains
+
+## Project Structure
 
 ```text
-/
+engineering-lab/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
 ├── public/
 ├── src/
-│   └── pages/
-│       └── index.astro
-└── package.json
+│   ├── components/
+│   ├── data/
+│   ├── layouts/
+│   ├── pages/
+│   └── styles/
+├── astro.config.mjs
+├── package.json
+└── tsconfig.json
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
+## Getting Started
 
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
+### Prerequisites
 
-Any static assets, like images, can be placed in the `public/` directory.
+- Node.js (>= 22.23.4)
+- npm
 
-## 🧞 Commands
+### Installation
 
-All commands are run from the root of the project, from a terminal:
+```bash
+git clone https://github.com/amjadalsayedali/engineering-lab.git
+cd engineering-lab
+npm ci
+```
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+### Local Development
 
-## 👀 Want to learn more?
+```bash
+npm run dev
+```
 
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+The development server is available at:
+
+http://localhost:4321
+
+### Production Build
+
+```bash
+npm run build
+```
+
+### Preview
+
+```bash
+npm run preview
+```
+
+## Deployment
+
+The website is hosted on my personal Linux infrastructure.
+
+The repository includes a GitHub Actions deployment workflow.
+
+Server-specific configurations and sensitive infrastructure details are not part of this public repository.
+
+## Project Goals
+
+- Gain practical experience with modern web development
+- Explore self-hosting and Linux infrastructure
+- Improve deployment and automation skills
+- Document and showcase personal engineering projects
+
+## Author
+
+**Amjad Alsayed Ali**
+
+Computer Science Student at Heinrich Heine University Düsseldorf
+
+- [GitHub](https://github.com/amjadalsayedali)
+- [LinkedIn](https://www.linkedin.com/in/amjad-alsayed-ali)
+- [Website](https://www.amjadalsayedali.de)
